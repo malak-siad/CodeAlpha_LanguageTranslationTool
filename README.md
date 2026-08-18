@@ -1,54 +1,48 @@
-# CodeAlpha - Language Translation Tool
+# CodeAlpha_LanguageTranslationTool
 
-Application web de traduction de texte, réalisée dans le cadre du stage **Artificial Intelligence Internship** chez **CodeAlpha**.
+A web-based language translation tool developed as part of the **CodeAlpha Artificial Intelligence Internship — Task 1**.
 
-## Description
+## Overview
 
-Cette application permet de :
-- Saisir un texte dans une langue source
-- Choisir la langue source et la langue cible parmi toutes les langues supportées
-- Obtenir la traduction instantanément
-- Écouter la traduction grâce à la synthèse vocale (text-to-speech)
+The application allows users to:
 
-## Technologies utilisées
+* Enter text and select source and target languages
+* Translate text instantly
+* Listen to the translated text using text-to-speech
 
-- [Streamlit](https://streamlit.io/) — interface web interactive
-- [deep-translator](https://pypi.org/project/deep-translator/) — moteur de traduction (Google Translate)
-- [gTTS](https://pypi.org/project/gTTS/) — synthèse vocale (Google Text-to-Speech)
+## Technologies
+
+* Python
+* Streamlit
+* deep-translator
+* gTTS
 
 ## Installation
 
 ```bash
-git clone https://github.com/<votre-utilisateur>/CodeAlpha_LanguageTranslationTool.git
+git clone https://github.com/<your-username>/CodeAlpha_LanguageTranslationTool.git
 cd CodeAlpha_LanguageTranslationTool
 pip install -r requirements.txt
 ```
 
-## Utilisation
+## Usage
 
 ```bash
 streamlit run app.py
 ```
 
-L'application s'ouvre automatiquement dans le navigateur à l'adresse `http://localhost:8501`.
+The application will open in your browser at `http://localhost:8501`.
 
-## Structure du projet
+## Project Structure
 
-```
+```text
 CodeAlpha_LanguageTranslationTool/
-├── app.py              # Application Streamlit principale
-├── app.ipynb           # Notebook de développement / exploration
-├── requirements.txt    # Dépendances Python
+├── app.py
+├── app.ipynb
+├── requirements.txt
 └── README.md
 ```
 
-## Aperçu
+## Author
 
-1. L'utilisateur entre un texte
-2. Il sélectionne la langue source et la langue cible
-3. Il clique sur "Translate"
-4. Le résultat s'affiche, avec un bouton audio pour l'écouter
-
-## Auteur
-
-Projet réalisé par Malakou dans le cadre du stage CodeAlpha (Task 1 - Language Translation Tool).
+Developed as part of the **CodeAlpha Artificial Intelligence Internship — Task 1**.
